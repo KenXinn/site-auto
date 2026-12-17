@@ -3,15 +3,31 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://auto.sengkunidev.web.id/</loc>
-    <lastmod>2026-12-17T14:16:15+00:00</lastmod>
+    <lastmod>2026-12-17T14:21:56+00:00</lastmod>
   </url>
   <url>
     <loc>https://auto.sengkunidev.web.id/about.html</loc>
-    <lastmod>2026-12-17T14:16:15+00:00</lastmod>
+    <lastmod>2026-12-17T14:21:56+00:00</lastmod>
   </url>
   <url>
     <loc>https://auto.sengkunidev.web.id/privacy.html</loc>
-    <lastmod>2026-12-17T14:16:15+00:00</lastmod>
+    <lastmod>2026-12-17T14:21:56+00:00</lastmod>
+  </url>
+  <url>
+    <loc>https://auto.sengkunidev.web.id/p/three_channel_1080p_car_dash_cam.html</loc>
+    <lastmod>2026-12-17T11:05:33+00:00</lastmod>
+    <image:image>
+      <image:loc>https://auto.sengkunidev.web.id/images/three_channel_1080p_car_dash_cam.jpg</image:loc>
+      <image:title>Three-Channel 1080P Dash Cam Buyer’s Guide and Overview</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://auto.sengkunidev.web.id/p/pke_lf_tester_automotive_transponder_coil.html</loc>
+    <lastmod>2026-12-17T09:02:22+00:00</lastmod>
+    <image:image>
+      <image:loc>https://auto.sengkunidev.web.id/images/pke_lf_tester_automotive_transponder_coil.jpg</image:loc>
+      <image:title>Automotive Transponder Coil Detector — Design and Key Details Explained</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://auto.sengkunidev.web.id/p/factory_hot_selling_250cc_motorcycle_engine.html</loc>
@@ -99,22 +115,6 @@
     <image:image>
       <image:loc>https://auto.sengkunidev.web.id/images/waterproof_4_3_inch_motorcycle_gps_navigator.jpg</image:loc>
       <image:title>Waterproof 4.3-Inch Motorcycle GPS Navigator — Is It Actually Worth It?</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://auto.sengkunidev.web.id/p/three_channel_1080p_car_dash_cam.html</loc>
-    <lastmod>2026-12-17T11:05:33+00:00</lastmod>
-    <image:image>
-      <image:loc>https://auto.sengkunidev.web.id/images/three_channel_1080p_car_dash_cam.jpg</image:loc>
-      <image:title>Three-Channel 1080P Dash Cam Buyer’s Guide and Overview</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://auto.sengkunidev.web.id/p/pke_lf_tester_automotive_transponder_coil.html</loc>
-    <lastmod>2026-12-17T09:02:22+00:00</lastmod>
-    <image:image>
-      <image:loc>https://auto.sengkunidev.web.id/images/pke_lf_tester_automotive_transponder_coil.jpg</image:loc>
-      <image:title>Automotive Transponder Coil Detector — Design and Key Details Explained</image:title>
     </image:image>
   </url>
   <url>
