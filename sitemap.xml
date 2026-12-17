@@ -3,15 +3,15 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://auto.sengkunidev.web.id/</loc>
-    <lastmod>2026-12-17T14:21:56+00:00</lastmod>
+    <lastmod>2026-12-17T15:59:07+00:00</lastmod>
   </url>
   <url>
     <loc>https://auto.sengkunidev.web.id/about.html</loc>
-    <lastmod>2026-12-17T14:21:56+00:00</lastmod>
+    <lastmod>2026-12-17T15:59:07+00:00</lastmod>
   </url>
   <url>
     <loc>https://auto.sengkunidev.web.id/privacy.html</loc>
-    <lastmod>2026-12-17T14:21:56+00:00</lastmod>
+    <lastmod>2026-12-17T15:59:07+00:00</lastmod>
   </url>
   <url>
     <loc>https://auto.sengkunidev.web.id/p/three_channel_1080p_car_dash_cam.html</loc>
@@ -115,6 +115,14 @@
     <image:image>
       <image:loc>https://auto.sengkunidev.web.id/images/waterproof_4_3_inch_motorcycle_gps_navigator.jpg</image:loc>
       <image:title>Waterproof 4.3-Inch Motorcycle GPS Navigator — Is It Actually Worth It?</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://auto.sengkunidev.web.id/p/for_vw_volkswagen_jeep_ram_dodge_chrysler_car.html</loc>
+    <lastmod>2026-12-17T14:55:54+00:00</lastmod>
+    <image:image>
+      <image:loc>https://auto.sengkunidev.web.id/images/for_vw_volkswagen_jeep_ram_dodge_chrysler_car.jpg</image:loc>
+      <image:title>VW Volkswagen Jeep Ram Dodge Chrysler Car Accessory — What You Should Know</image:title>
     </image:image>
   </url>
   <url>
