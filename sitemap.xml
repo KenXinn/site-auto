@@ -3,15 +3,31 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://auto.sengkunidev.web.id/</loc>
-    <lastmod>2026-12-17T15:59:07+00:00</lastmod>
+    <lastmod>2026-12-18T02:21:58+00:00</lastmod>
   </url>
   <url>
     <loc>https://auto.sengkunidev.web.id/about.html</loc>
-    <lastmod>2026-12-17T15:59:07+00:00</lastmod>
+    <lastmod>2026-12-18T02:21:58+00:00</lastmod>
   </url>
   <url>
     <loc>https://auto.sengkunidev.web.id/privacy.html</loc>
-    <lastmod>2026-12-17T15:59:07+00:00</lastmod>
+    <lastmod>2026-12-18T02:21:58+00:00</lastmod>
+  </url>
+  <url>
+    <loc>https://auto.sengkunidev.web.id/p/misodo_foldable_electric_scooter_with_seat.html</loc>
+    <lastmod>2026-12-18T01:01:18+00:00</lastmod>
+    <image:image>
+      <image:loc>https://auto.sengkunidev.web.id/images/misodo_foldable_electric_scooter_with_seat.jpg</image:loc>
+      <image:title>A More Comfortable Commute: Misodo Foldable Electric Scooter With Seat</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://auto.sengkunidev.web.id/p/800w_12v_car_heater_3_hole_electric_heating.html</loc>
+    <lastmod>2026-12-18T00:49:01+00:00</lastmod>
+    <image:image>
+      <image:loc>https://auto.sengkunidev.web.id/images/800w_12v_car_heater_3_hole_electric_heating.jpg</image:loc>
+      <image:title>800W 12V Car Heater — Design, Build &amp; Key Features Explained</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://auto.sengkunidev.web.id/p/three_channel_1080p_car_dash_cam.html</loc>
@@ -115,6 +131,38 @@
     <image:image>
       <image:loc>https://auto.sengkunidev.web.id/images/waterproof_4_3_inch_motorcycle_gps_navigator.jpg</image:loc>
       <image:title>Waterproof 4.3-Inch Motorcycle GPS Navigator — Is It Actually Worth It?</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://auto.sengkunidev.web.id/p/4pcs_universal_car_front_bumper_lip_body_kit.html</loc>
+    <lastmod>2026-12-18T00:47:49+00:00</lastmod>
+    <image:image>
+      <image:loc>https://auto.sengkunidev.web.id/images/4pcs_universal_car_front_bumper_lip_body_kit.jpg</image:loc>
+      <image:title>4-Piece Universal Car Front Bumper Lip Body Kit — Is It Actually Worth It?</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://auto.sengkunidev.web.id/p/universal_android_13_car_stereo.html</loc>
+    <lastmod>2026-12-17T23:06:56+00:00</lastmod>
+    <image:image>
+      <image:loc>https://auto.sengkunidev.web.id/images/universal_android_13_car_stereo.jpg</image:loc>
+      <image:title>Universal Android 13 Car Stereo at $31.65: GPS, Bluetooth and 64GB</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://auto.sengkunidev.web.id/p/off_road_electric_scooter_1200w_motor_25_miles.html</loc>
+    <lastmod>2026-12-17T19:01:50+00:00</lastmod>
+    <image:image>
+      <image:loc>https://auto.sengkunidev.web.id/images/off_road_electric_scooter_1200w_motor_25_miles.jpg</image:loc>
+      <image:title>Looking for an Off-Road Electric Scooter? Check This 1200W Model</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://auto.sengkunidev.web.id/p/body_kit_front_lip_rear_diffuser_side_skirts.html</loc>
+    <lastmod>2026-12-17T16:52:04+00:00</lastmod>
+    <image:image>
+      <image:loc>https://auto.sengkunidev.web.id/images/body_kit_front_lip_rear_diffuser_side_skirts.jpg</image:loc>
+      <image:title>Front Lip Rear Diffuser Side Skirts — Design Breakdown</image:title>
     </image:image>
   </url>
   <url>
