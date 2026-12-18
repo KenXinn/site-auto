@@ -3,15 +3,31 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://auto.sengkunidev.web.id/</loc>
-    <lastmod>2026-12-18T02:21:58+00:00</lastmod>
+    <lastmod>2026-12-18T14:22:00+00:00</lastmod>
   </url>
   <url>
     <loc>https://auto.sengkunidev.web.id/about.html</loc>
-    <lastmod>2026-12-18T02:21:58+00:00</lastmod>
+    <lastmod>2026-12-18T14:22:00+00:00</lastmod>
   </url>
   <url>
     <loc>https://auto.sengkunidev.web.id/privacy.html</loc>
-    <lastmod>2026-12-18T02:21:58+00:00</lastmod>
+    <lastmod>2026-12-18T14:22:00+00:00</lastmod>
+  </url>
+  <url>
+    <loc>https://auto.sengkunidev.web.id/p/car_exhaust_pipe_muffler_2_25_57mm_inlet_3.html</loc>
+    <lastmod>2026-12-18T12:52:40+00:00</lastmod>
+    <image:image>
+      <image:loc>https://auto.sengkunidev.web.id/images/car_exhaust_pipe_muffler_2_25_57mm_inlet_3.jpg</image:loc>
+      <image:title>Car Exhaust Muffler Buyer’s Guide: 2.25-Inch Inlet Explained</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://auto.sengkunidev.web.id/p/himoto_e_bike_front_wind_deflector.html</loc>
+    <lastmod>2026-12-18T08:58:00+00:00</lastmod>
+    <image:image>
+      <image:loc>https://auto.sengkunidev.web.id/images/himoto_e_bike_front_wind_deflector.jpg</image:loc>
+      <image:title>Himoto E-Bike Front Wind Deflector: Is It Good Value?</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://auto.sengkunidev.web.id/p/misodo_foldable_electric_scooter_with_seat.html</loc>
@@ -131,6 +147,14 @@
     <image:image>
       <image:loc>https://auto.sengkunidev.web.id/images/waterproof_4_3_inch_motorcycle_gps_navigator.jpg</image:loc>
       <image:title>Waterproof 4.3-Inch Motorcycle GPS Navigator — Is It Actually Worth It?</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://auto.sengkunidev.web.id/p/custom_fairing_kit_for_honda_cbr600rr.html</loc>
+    <lastmod>2026-12-18T04:54:12+00:00</lastmod>
+    <image:image>
+      <image:loc>https://auto.sengkunidev.web.id/images/custom_fairing_kit_for_honda_cbr600rr.jpg</image:loc>
+      <image:title>Looking for a Honda CBR600RR Fairing Kit? Check This Custom Option</image:title>
     </image:image>
   </url>
   <url>
