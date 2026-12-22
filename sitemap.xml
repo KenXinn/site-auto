@@ -3,15 +3,31 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://auto.sengkunidev.web.id/</loc>
-    <lastmod>2026-12-21T14:22:00+00:00</lastmod>
+    <lastmod>2026-12-22T02:21:56+00:00</lastmod>
   </url>
   <url>
     <loc>https://auto.sengkunidev.web.id/about.html</loc>
-    <lastmod>2026-12-21T14:22:00+00:00</lastmod>
+    <lastmod>2026-12-22T02:21:56+00:00</lastmod>
   </url>
   <url>
     <loc>https://auto.sengkunidev.web.id/privacy.html</loc>
-    <lastmod>2026-12-21T14:22:00+00:00</lastmod>
+    <lastmod>2026-12-22T02:21:56+00:00</lastmod>
+  </url>
+  <url>
+    <loc>https://auto.sengkunidev.web.id/p/off_road_electric_scooter_adults_dual_suspension_shorts.html</loc>
+    <lastmod>2026-12-22T01:04:43+00:00</lastmod>
+    <image:image>
+      <image:loc>https://auto.sengkunidev.web.id/images/off_road_electric_scooter_adults_dual_suspension_shorts.jpg</image:loc>
+      <image:title>Off Road Electric Scooter Adults, Dual Suspension E-Scooter — What You Should Know #Shorts</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://auto.sengkunidev.web.id/p/bcuoz_360_five_lens_dash_cam.html</loc>
+    <lastmod>2026-12-22T00:52:47+00:00</lastmod>
+    <image:image>
+      <image:loc>https://auto.sengkunidev.web.id/images/bcuoz_360_five_lens_dash_cam.jpg</image:loc>
+      <image:title>Looking for a Five-Camera Dash Cam? Check Out This BCUOZ Model</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://auto.sengkunidev.web.id/p/universal_motorcycle_exhaust_scooter_modified_shorts.html</loc>
@@ -243,6 +259,70 @@
     <image:image>
       <image:loc>https://auto.sengkunidev.web.id/images/waterproof_4_3_inch_motorcycle_gps_navigator.jpg</image:loc>
       <image:title>Waterproof 4.3-Inch Motorcycle GPS Navigator — Is It Actually Worth It?</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://auto.sengkunidev.web.id/p/10_android_15_car_radio_for_toyota_highlander.html</loc>
+    <lastmod>2026-12-21T22:45:31+00:00</lastmod>
+    <image:image>
+      <image:loc>https://auto.sengkunidev.web.id/images/10_android_15_car_radio_for_toyota_highlander.jpg</image:loc>
+      <image:title>Android 15 Car Radio for Toyota Highlander — Design and Features Explained</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://auto.sengkunidev.web.id/p/1080p_multi_lens_360_car_dash_cam.html</loc>
+    <lastmod>2026-12-21T22:45:17+00:00</lastmod>
+    <image:image>
+      <image:loc>https://auto.sengkunidev.web.id/images/1080p_multi_lens_360_car_dash_cam.jpg</image:loc>
+      <image:title>1080P Multi-Lens 360° Car Dash Cam Buyer’s Guide &amp; Overview</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://auto.sengkunidev.web.id/p/update_version_gt100_plus_gpt_enet_doip_obd2.html</loc>
+    <lastmod>2026-12-21T21:10:28+00:00</lastmod>
+    <image:image>
+      <image:loc>https://auto.sengkunidev.web.id/images/update_version_gt100_plus_gpt_enet_doip_obd2.jpg</image:loc>
+      <image:title>Update Version GT100 Plus GPT ENET DOIP OBD2 — Is It Actually Worth It?</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://auto.sengkunidev.web.id/p/for_dodge_ram_1500_2002_2024_plastic_fender_flares.html</loc>
+    <lastmod>2026-12-21T20:57:28+00:00</lastmod>
+    <image:image>
+      <image:loc>https://auto.sengkunidev.web.id/images/for_dodge_ram_1500_2002_2024_plastic_fender_flares.jpg</image:loc>
+      <image:title>Dodge RAM 1500 Fender Flares: Strong Value at the Sale Price</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://auto.sengkunidev.web.id/p/1200w_foldable_off_road_electric_scooter_shorts.html</loc>
+    <lastmod>2026-12-21T20:45:38+00:00</lastmod>
+    <image:image>
+      <image:loc>https://auto.sengkunidev.web.id/images/1200w_foldable_off_road_electric_scooter_shorts.jpg</image:loc>
+      <image:title>1200W Off-Road Electric Scooter — Design, Build &amp; Key Features #Shorts</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://auto.sengkunidev.web.id/p/byd_shark_6_dual_dash_cam.html</loc>
+    <lastmod>2026-12-21T16:53:19+00:00</lastmod>
+    <image:image>
+      <image:loc>https://auto.sengkunidev.web.id/images/byd_shark_6_dual_dash_cam.jpg</image:loc>
+      <image:title>BYD Shark 6 Dual Dash Cam — Is It Actually Worth It?</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://auto.sengkunidev.web.id/p/500w_folding_electric_commuter_scooter.html</loc>
+    <lastmod>2026-12-21T16:48:18+00:00</lastmod>
+    <image:image>
+      <image:loc>https://auto.sengkunidev.web.id/images/500w_folding_electric_commuter_scooter.jpg</image:loc>
+      <image:title>500W Folding Electric Scooter — Design, Build &amp; Key Features Explained</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://auto.sengkunidev.web.id/p/grandnavi_720p_usb_dash_cam.html</loc>
+    <lastmod>2026-12-21T14:58:08+00:00</lastmod>
+    <image:image>
+      <image:loc>https://auto.sengkunidev.web.id/images/grandnavi_720p_usb_dash_cam.jpg</image:loc>
+      <image:title>Grandnavi 720P USB Dash Cam Review: Practical Recording for Less</image:title>
     </image:image>
   </url>
   <url>
