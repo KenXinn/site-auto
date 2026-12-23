@@ -3,15 +3,31 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://auto.sengkunidev.web.id/</loc>
-    <lastmod>2026-12-23T02:21:57+00:00</lastmod>
+    <lastmod>2026-12-23T14:21:53+00:00</lastmod>
   </url>
   <url>
     <loc>https://auto.sengkunidev.web.id/about.html</loc>
-    <lastmod>2026-12-23T02:21:57+00:00</lastmod>
+    <lastmod>2026-12-23T14:21:53+00:00</lastmod>
   </url>
   <url>
     <loc>https://auto.sengkunidev.web.id/privacy.html</loc>
-    <lastmod>2026-12-23T02:21:57+00:00</lastmod>
+    <lastmod>2026-12-23T14:21:53+00:00</lastmod>
+  </url>
+  <url>
+    <loc>https://auto.sengkunidev.web.id/p/vantrue_rear_camera_for_vehicles.html</loc>
+    <lastmod>2026-12-23T13:12:31+00:00</lastmod>
+    <image:image>
+      <image:loc>https://auto.sengkunidev.web.id/images/vantrue_rear_camera_for_vehicles.jpg</image:loc>
+      <image:title>Vantrue Rear Camera for Safer Reversing and Parking</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://auto.sengkunidev.web.id/p/e5b_high_speed_electric_scooter_3000w2_dual.html</loc>
+    <lastmod>2026-12-23T12:57:02+00:00</lastmod>
+    <image:image>
+      <image:loc>https://auto.sengkunidev.web.id/images/e5b_high_speed_electric_scooter_3000w2_dual.jpg</image:loc>
+      <image:title>Before You Buy the E5B Electric Scooter: Dual Motor Buyer’s Guide</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://auto.sengkunidev.web.id/p/super73_battery_protection_shell.html</loc>
@@ -291,6 +307,62 @@
     <image:image>
       <image:loc>https://auto.sengkunidev.web.id/images/waterproof_4_3_inch_motorcycle_gps_navigator.jpg</image:loc>
       <image:title>Waterproof 4.3-Inch Motorcycle GPS Navigator — Is It Actually Worth It?</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://auto.sengkunidev.web.id/p/thinkcar_thinkscan_689bt_pro_scanner_shorts.html</loc>
+    <lastmod>2026-12-23T11:10:44+00:00</lastmod>
+    <image:image>
+      <image:loc>https://auto.sengkunidev.web.id/images/thinkcar_thinkscan_689bt_pro_scanner_shorts.jpg</image:loc>
+      <image:title>THINKSCAN 689BT Pro Review: Professional OBD2 Value at $687.81 #Shorts</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://auto.sengkunidev.web.id/p/byd_dash_cam_with_adas.html</loc>
+    <lastmod>2026-12-23T10:54:01+00:00</lastmod>
+    <image:image>
+      <image:loc>https://auto.sengkunidev.web.id/images/byd_dash_cam_with_adas.jpg</image:loc>
+      <image:title>Looking for a BYD Dash Cam? Check Out This ADAS DVR</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://auto.sengkunidev.web.id/p/70mai_a810_dash_cam_front_rear_4k_1080p_imx678_shorts.html</loc>
+    <lastmod>2026-12-23T08:49:29+00:00</lastmod>
+    <image:image>
+      <image:loc>https://auto.sengkunidev.web.id/images/70mai_a810_dash_cam_front_rear_4k_1080p_imx678_shorts.jpg</image:loc>
+      <image:title>Before You Buy 70mai A810 Dash Cam: 4K Front, 1080P Rear Guide #Shorts</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://auto.sengkunidev.web.id/p/universal_car_cover_190t_waterproof_all_weather_uv_shorts.html</loc>
+    <lastmod>2026-12-23T03:11:43+00:00</lastmod>
+    <image:image>
+      <image:loc>https://auto.sengkunidev.web.id/images/universal_car_cover_190t_waterproof_all_weather_uv_shorts.jpg</image:loc>
+      <image:title>Protect Your Parked Car with a Universal 190T Waterproof Car Cover #Shorts</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://auto.sengkunidev.web.id/p/sxl_25_000w_electric_off_road_motorcycle.html</loc>
+    <lastmod>2026-12-23T03:10:01+00:00</lastmod>
+    <image:image>
+      <image:loc>https://auto.sengkunidev.web.id/images/sxl_25_000w_electric_off_road_motorcycle.jpg</image:loc>
+      <image:title>25,000W Electric Off-Road Motorcycle | SXL Stealth Bomber Review</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://auto.sengkunidev.web.id/p/muffler_tip_for_toyota_rav4_xa50_2019_2020.html</loc>
+    <lastmod>2026-12-23T03:04:54+00:00</lastmod>
+    <image:image>
+      <image:loc>https://auto.sengkunidev.web.id/images/muffler_tip_for_toyota_rav4_xa50_2019_2020.jpg</image:loc>
+      <image:title>Toyota RAV4 XA50 Exhaust Tip 2019–2020 — Design and Fit Explained</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://auto.sengkunidev.web.id/p/4k_dual_dash_cam_for_bmw_shorts.html</loc>
+    <lastmod>2026-12-23T02:48:19+00:00</lastmod>
+    <image:image>
+      <image:loc>https://auto.sengkunidev.web.id/images/4k_dual_dash_cam_for_bmw_shorts.jpg</image:loc>
+      <image:title>Looking for a BMW Dash Cam? Compare This 4K Dual-Camera Option #Shorts</image:title>
     </image:image>
   </url>
   <url>
