@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
   <channel>
     <title>Sengkuni Auto Gear</title>
     <link>https://auto.sengkunidev.web.id/</link>
+    <atom:link href="https://auto.sengkunidev.web.id/feed.xml" rel="self" type="application/rss+xml" />
     <description>Practical micro-reviews of CarPlay screens, 4K dash cams, OBD2 scanners, and car upgrades.</description>
     <language>en-us</language>
     <lastBuildDate>Wed, 30 Dec 2026 16:31:50 GMT</lastBuildDate>
@@ -455,20 +456,20 @@
       <media:content url="https://auto.sengkunidev.web.id/images/dodge_charger_srt_style_front_splitter_kit.jpg" medium="image" type="image/jpeg" />
     </item>
     <item>
-      <title>51mm Universal Motorcycle Exhaust Muffler — Design and Fitment Explained</title>
-      <link>https://auto.sengkunidev.web.id/p/51mm_universal_motorcycle_exhaust_stainless_steel.html</link>
-      <guid isPermaLink="true">https://auto.sengkunidev.web.id/p/51mm_universal_motorcycle_exhaust_stainless_steel.html</guid>
-      <pubDate>Wed, 16 Dec 2026 10:47:45 GMT</pubDate>
-      <description>Was $66.74, now $24.04</description>
-      <media:content url="https://auto.sengkunidev.web.id/images/51mm_universal_motorcycle_exhaust_stainless_steel.jpg" medium="image" type="image/jpeg" />
+      <title>XTOOL D5S 5-System Car Scanner: Strong Value at This Price</title>
+      <link>https://auto.sengkunidev.web.id/p/xtool_d5s_5_system_car_scanner.html</link>
+      <guid isPermaLink="true">https://auto.sengkunidev.web.id/p/xtool_d5s_5_system_car_scanner.html</guid>
+      <pubDate>Thu, 03 Dec 2026 09:53:14 GMT</pubDate>
+      <description>Was $240.56, now $102.31</description>
+      <media:content url="https://auto.sengkunidev.web.id/images/xtool_d5s_5_system_car_scanner.jpg" medium="image" type="image/jpeg" />
     </item>
     <item>
-      <title>EOEOTWO GT06 Electric Scooter — Design, Build and Key Features</title>
-      <link>https://auto.sengkunidev.web.id/p/eoeotwo_gt06_electric_scooter_for_adults_1200w.html</link>
-      <guid isPermaLink="true">https://auto.sengkunidev.web.id/p/eoeotwo_gt06_electric_scooter_for_adults_1200w.html</guid>
-      <pubDate>Wed, 16 Dec 2026 08:54:39 GMT</pubDate>
-      <description>Was $822.30, now $354.55</description>
-      <media:content url="https://auto.sengkunidev.web.id/images/eoeotwo_gt06_electric_scooter_for_adults_1200w.jpg" medium="image" type="image/jpeg" />
+      <title>Wireless CarPlay Decoder — Design, Compatibility and Features Explained</title>
+      <link>https://auto.sengkunidev.web.id/p/wireless_carplay_upgrade_for_dodge_jeep.html</link>
+      <guid isPermaLink="true">https://auto.sengkunidev.web.id/p/wireless_carplay_upgrade_for_dodge_jeep.html</guid>
+      <pubDate>Thu, 03 Dec 2026 09:53:05 GMT</pubDate>
+      <description>Was $657.97, now $197.39</description>
+      <media:content url="https://auto.sengkunidev.web.id/images/wireless_carplay_upgrade_for_dodge_jeep.jpg" medium="image" type="image/jpeg" />
     </item>
     <item>
       <title>Volvo S60 V60 Front Diffuser: Strong Value at $67.19?</title>

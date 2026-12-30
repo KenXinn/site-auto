@@ -1,0 +1,30 @@
+# Sengkuni Auto Gear
+> Practical micro-reviews of CarPlay screens, 4K dash cams, OBD2 scanners, and car upgrades.
+
+## Feeds & Indexing
+- Homepage: https://auto.sengkunidev.web.id/
+- XML Sitemap: https://auto.sengkunidev.web.id/sitemap.xml
+- RSS Feed: https://auto.sengkunidev.web.id/feed.xml
+- About: https://auto.sengkunidev.web.id/about.html
+
+## Featured Articles
+- [XTOOL D5S 5-System Car Scanner: Strong Value at This Price](https://auto.sengkunidev.web.id/p/xtool_d5s_5_system_car_scanner.html)
+- [Wireless CarPlay Decoder — Design, Compatibility and Features Explained](https://auto.sengkunidev.web.id/p/wireless_carplay_upgrade_for_dodge_jeep.html)
+- [Looking for a Cordless Car Vacuum? Check Out This Wireless Cleaner](https://auto.sengkunidev.web.id/p/wireless_car_vacuum_cleaner.html)
+- [Looking for a Cordless Car Vacuum? Check Out This Mini Blower](https://auto.sengkunidev.web.id/p/wireless_car_vacuum_and_mini_blower.html)
+- [Waterproof 4.3-Inch Motorcycle GPS Navigator — Is It Actually Worth It?](https://auto.sengkunidev.web.id/p/waterproof_4_3_inch_motorcycle_gps_navigator.html)
+- [Looking for a 4G GPS Car Tracker? Check Out the TKSTAR TK915](https://auto.sengkunidev.web.id/p/tkstar_tk915_4g_gps_car_tracker.html)
+- [THINKCAR VENU 90 TPMS Programmer — Is It Actually Worth It?](https://auto.sengkunidev.web.id/p/thinkcar_venu_90_tpms_programmer.html)
+- [T100 Android Car GPS — Design, Build & Key Features](https://auto.sengkunidev.web.id/p/t100_android_car_gps_navigation.html)
+- [Cut Car Odours with a Solar Rechargeable Car Air Purifier](https://auto.sengkunidev.web.id/p/solar_rechargeable_car_air_purifier.html)
+- [Portable 3-in-1 Espresso Coffee Maker for Home, Car and Camping](https://auto.sengkunidev.web.id/p/portable_3_in_1_espresso_coffee_maker.html)
+- [Looking for a Car Display? Check Out This HIEHA 8.1-Inch 2K Screen](https://auto.sengkunidev.web.id/p/hieha_8_1_inch_2k_car_display.html)
+- [G100 10.1-Inch CarPlay Stereo — Design, Build & Key Features Explained](https://auto.sengkunidev.web.id/p/g100_10_1_inch_carplay_stereo.html)
+- [Fanttik V10 4-in-1 Car Vacuum — Design, Build & Features Explained](https://auto.sengkunidev.web.id/p/fanttik_v10_4_in_1_car_vacuum.html)
+- [Brushless Car Vacuum and Inflator — Design, Features and Functions Explained](https://auto.sengkunidev.web.id/p/brushless_car_vacuum_and_inflator.html)
+- [BQCC 10.1-Inch Wireless CarPlay MP5 Player — Key Features Explained](https://auto.sengkunidev.web.id/p/bqcc_10_1_inch_wireless_carplay_mp5_player.html)
+- [Looking for a Cordless Car Air Pump? Try Baseus Digital](https://auto.sengkunidev.web.id/p/baseus_wireless_digital_car_air_pump.html)
+- [Audi A4 B8 8.9-Inch Touchscreen Buyer's Guide and Overview](https://auto.sengkunidev.web.id/p/audi_a4_b8_8_9_inch_touchscreen_display.html)
+- [Universal GPS Car HUD Speedometer — Is It Actually Worth It?](https://auto.sengkunidev.web.id/p/universal_gps_car_hud_speedometer.html)
+- [Toyota RAV4 10.1-Inch CarPlay Stereo — Closer Look & Features](https://auto.sengkunidev.web.id/p/toyota_rav4_10_1_inch_carplay_stereo.html)
+- [Single DIN Wireless CarPlay Stereo — Is It Actually Worth It?](https://auto.sengkunidev.web.id/p/single_din_wireless_carplay_stereo.html)
