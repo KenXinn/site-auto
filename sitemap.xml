@@ -3,15 +3,31 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://auto.sengkunidev.web.id/</loc>
-    <lastmod>2026-12-30T18:33:56+00:00</lastmod>
+    <lastmod>2026-12-31T02:22:05+00:00</lastmod>
   </url>
   <url>
     <loc>https://auto.sengkunidev.web.id/about.html</loc>
-    <lastmod>2026-12-30T18:33:56+00:00</lastmod>
+    <lastmod>2026-12-31T02:22:05+00:00</lastmod>
   </url>
   <url>
     <loc>https://auto.sengkunidev.web.id/privacy.html</loc>
-    <lastmod>2026-12-30T18:33:56+00:00</lastmod>
+    <lastmod>2026-12-31T02:22:05+00:00</lastmod>
+  </url>
+  <url>
+    <loc>https://auto.sengkunidev.web.id/p/urlife_1500w_electric_off_road_motorcycle.html</loc>
+    <lastmod>2026-12-31T01:20:25+00:00</lastmod>
+    <image:image>
+      <image:loc>https://auto.sengkunidev.web.id/images/urlife_1500w_electric_off_road_motorcycle.jpg</image:loc>
+      <image:title>Looking for an Electric Off-Road Motorcycle? Check This 1500W Option</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://auto.sengkunidev.web.id/p/android_16_carplay_auto_for_vw_caravelle_6.html</loc>
+    <lastmod>2026-12-31T00:54:09+00:00</lastmod>
+    <image:image>
+      <image:loc>https://auto.sengkunidev.web.id/images/android_16_carplay_auto_for_vw_caravelle_6.jpg</image:loc>
+      <image:title>VW Caravelle 6 Android 16 CarPlay Auto — Design and Features Explained</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://auto.sengkunidev.web.id/p/ddpai_z60_pro_4k_dash_cam.html</loc>
