@@ -3,15 +3,31 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://auto.sengkunidev.web.id/</loc>
-    <lastmod>2026-12-31T02:22:05+00:00</lastmod>
+    <lastmod>2026-12-31T14:22:02+00:00</lastmod>
   </url>
   <url>
     <loc>https://auto.sengkunidev.web.id/about.html</loc>
-    <lastmod>2026-12-31T02:22:05+00:00</lastmod>
+    <lastmod>2026-12-31T14:22:02+00:00</lastmod>
   </url>
   <url>
     <loc>https://auto.sengkunidev.web.id/privacy.html</loc>
-    <lastmod>2026-12-31T02:22:05+00:00</lastmod>
+    <lastmod>2026-12-31T14:22:02+00:00</lastmod>
+  </url>
+  <url>
+    <loc>https://auto.sengkunidev.web.id/p/universal_carbon_fibre_motorcycle_exhaust_muffler.html</loc>
+    <lastmod>2026-12-31T13:20:46+00:00</lastmod>
+    <image:image>
+      <image:loc>https://auto.sengkunidev.web.id/images/universal_carbon_fibre_motorcycle_exhaust_muffler.jpg</image:loc>
+      <image:title>Refresh Your Bike with This Universal Carbon Fibre Exhaust Muffler</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://auto.sengkunidev.web.id/p/powerful_handheld_turbo_air_blower.html</loc>
+    <lastmod>2026-12-31T13:14:39+00:00</lastmod>
+    <image:image>
+      <image:loc>https://auto.sengkunidev.web.id/images/powerful_handheld_turbo_air_blower.jpg</image:loc>
+      <image:title>Handheld Turbo Air Blower — Design, Build &amp; Key Features Explained</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://auto.sengkunidev.web.id/p/urlife_1500w_electric_off_road_motorcycle.html</loc>
