@@ -3,15 +3,31 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://auto.sengkunidev.web.id/</loc>
-    <lastmod>2026-12-31T14:22:02+00:00</lastmod>
+    <lastmod>2027-01-01T02:22:00+00:00</lastmod>
   </url>
   <url>
     <loc>https://auto.sengkunidev.web.id/about.html</loc>
-    <lastmod>2026-12-31T14:22:02+00:00</lastmod>
+    <lastmod>2027-01-01T02:22:00+00:00</lastmod>
   </url>
   <url>
     <loc>https://auto.sengkunidev.web.id/privacy.html</loc>
-    <lastmod>2026-12-31T14:22:02+00:00</lastmod>
+    <lastmod>2027-01-01T02:22:00+00:00</lastmod>
+  </url>
+  <url>
+    <loc>https://auto.sengkunidev.web.id/p/pd60_fuel_injector_and_ignition_simulator_mn300_shorts.html</loc>
+    <lastmod>2027-01-01T01:13:48+00:00</lastmod>
+    <image:image>
+      <image:loc>https://auto.sengkunidev.web.id/images/pd60_fuel_injector_and_ignition_simulator_mn300_shorts.jpg</image:loc>
+      <image:title>Simpler Fuel Injector Testing with the PD60+ MN300 Simulator #Shorts</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://auto.sengkunidev.web.id/p/launch_x431_crp919x_obd2_scanner_professional.html</loc>
+    <lastmod>2027-01-01T01:08:28+00:00</lastmod>
+    <image:image>
+      <image:loc>https://auto.sengkunidev.web.id/images/launch_x431_crp919x_obd2_scanner_professional.jpg</image:loc>
+      <image:title>LAUNCH X431 CRP919X OBD2 Scanner — Design and Features Explained</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://auto.sengkunidev.web.id/p/universal_carbon_fibre_motorcycle_exhaust_muffler.html</loc>
