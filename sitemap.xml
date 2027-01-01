@@ -3,15 +3,31 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://auto.sengkunidev.web.id/</loc>
-    <lastmod>2027-01-01T02:22:00+00:00</lastmod>
+    <lastmod>2027-01-01T14:22:06+00:00</lastmod>
   </url>
   <url>
     <loc>https://auto.sengkunidev.web.id/about.html</loc>
-    <lastmod>2027-01-01T02:22:00+00:00</lastmod>
+    <lastmod>2027-01-01T14:22:06+00:00</lastmod>
   </url>
   <url>
     <loc>https://auto.sengkunidev.web.id/privacy.html</loc>
-    <lastmod>2027-01-01T02:22:00+00:00</lastmod>
+    <lastmod>2027-01-01T14:22:06+00:00</lastmod>
+  </url>
+  <url>
+    <loc>https://auto.sengkunidev.web.id/p/ddpai_mini_pro_dash_cam_shorts.html</loc>
+    <lastmod>2027-01-01T13:00:15+00:00</lastmod>
+    <image:image>
+      <image:loc>https://auto.sengkunidev.web.id/images/ddpai_mini_pro_dash_cam_shorts.jpg</image:loc>
+      <image:title>DDPAI MINI Pro Dash Cam Review: Clearer 4K Road Coverage #Shorts</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://auto.sengkunidev.web.id/p/1296p_dual_triple_camera_dash_cam.html</loc>
+    <lastmod>2027-01-01T12:45:59+00:00</lastmod>
+    <image:image>
+      <image:loc>https://auto.sengkunidev.web.id/images/1296p_dual_triple_camera_dash_cam.jpg</image:loc>
+      <image:title>1296P Dual/Triple Camera Dash Cam for Better Road Coverage</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://auto.sengkunidev.web.id/p/pd60_fuel_injector_and_ignition_simulator_mn300_shorts.html</loc>
