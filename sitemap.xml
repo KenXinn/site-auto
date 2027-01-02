@@ -3,15 +3,31 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://auto.sengkunidev.web.id/</loc>
-    <lastmod>2027-01-01T14:22:06+00:00</lastmod>
+    <lastmod>2027-01-02T02:22:04+00:00</lastmod>
   </url>
   <url>
     <loc>https://auto.sengkunidev.web.id/about.html</loc>
-    <lastmod>2027-01-01T14:22:06+00:00</lastmod>
+    <lastmod>2027-01-02T02:22:04+00:00</lastmod>
   </url>
   <url>
     <loc>https://auto.sengkunidev.web.id/privacy.html</loc>
-    <lastmod>2027-01-01T14:22:06+00:00</lastmod>
+    <lastmod>2027-01-02T02:22:04+00:00</lastmod>
+  </url>
+  <url>
+    <loc>https://auto.sengkunidev.web.id/p/coswheel_r19_electric_off_road_motorcycle.html</loc>
+    <lastmod>2027-01-02T01:00:06+00:00</lastmod>
+    <image:image>
+      <image:loc>https://auto.sengkunidev.web.id/images/coswheel_r19_electric_off_road_motorcycle.jpg</image:loc>
+      <image:title>Looking for an Electric Off-Road Motorcycle? Check Out the COSWHEEL R19</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://auto.sengkunidev.web.id/p/arwibon_q30_adult_electric_scooter_2500w_motor_top_shorts.html</loc>
+    <lastmod>2027-01-02T00:55:37+00:00</lastmod>
+    <image:image>
+      <image:loc>https://auto.sengkunidev.web.id/images/arwibon_q30_adult_electric_scooter_2500w_motor_top_shorts.jpg</image:loc>
+      <image:title>A More Powerful Ride: Arwibon Q30 Adult Electric Scooter Review #Shorts</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://auto.sengkunidev.web.id/p/ddpai_mini_pro_dash_cam_shorts.html</loc>
